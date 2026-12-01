@@ -4,8 +4,8 @@
 set -euo pipefail
 cd "$(dirname "$0")/.."
 
-app=${1:?usage: bump.sh <tdash|tglab> <tag>}
-tag=${2:?usage: bump.sh <tdash|tglab> <tag>}
+app=${1:?usage: bump.sh <tdash|tglab|tgit> <tag>}
+tag=${2:?usage: bump.sh <tdash|tglab|tgit> <tag>}
 
 case $app in
 tdash)
@@ -17,6 +17,10 @@ tglab)
   desc="Terminal dashboard for GitLab merge requests"
   extra='    pkgshare.install "config.example.yaml"
     doc.install "README.md"'
+  ;;
+tgit)
+  desc="Terminal git client with a branch tree and a commit graph"
+  extra='    doc.install "README.md", "SPEC.md"'
   ;;
 *) echo "unknown app: $app" >&2; exit 1 ;;
 esac
