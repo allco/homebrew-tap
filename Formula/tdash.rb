@@ -5,23 +5,23 @@ class Tdash < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/allco/tdash/releases/download/v1.6.0/tdash_v1.6.0_darwin_arm64.tar.gz"
-      sha256 "0258a613de20a996cfc572283bff8ecafd31d97a82201f574142983decd6e2e1"
+      url "https://github.com/allco/tdash/releases/download/v1.7.3/tdash_v1.7.3_darwin_arm64.tar.gz"
+      sha256 "8dcdef8316657f7cd644ce2e018d4a720f91b490c11f39578a0a9ddfd0c9d367"
     end
     on_intel do
-      url "https://github.com/allco/tdash/releases/download/v1.6.0/tdash_v1.6.0_darwin_amd64.tar.gz"
-      sha256 "30e5ce632161607cf846cf0530d9f4141b4cdf48b774bb1cfde32041fd1848af"
+      url "https://github.com/allco/tdash/releases/download/v1.7.3/tdash_v1.7.3_darwin_amd64.tar.gz"
+      sha256 "f9730baa96c9aab2ea19a4b5cfbac1757d9aa20b8cbba2e211c1afc60d5f848b"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/allco/tdash/releases/download/v1.6.0/tdash_v1.6.0_linux_arm64.tar.gz"
-      sha256 "c69d9ca5a5462d9d6d7939638b49b327a7e0724701fd8bc946fffafa99d34d93"
+      url "https://github.com/allco/tdash/releases/download/v1.7.3/tdash_v1.7.3_linux_arm64.tar.gz"
+      sha256 "2d3cda9735876c28ccd6ad0bf16d7324f7e7c4d5a48e7ef7345bbb70116fcc6b"
     end
     on_intel do
-      url "https://github.com/allco/tdash/releases/download/v1.6.0/tdash_v1.6.0_linux_amd64.tar.gz"
-      sha256 "7491d9bb41e552643382a056c41ef38ab04f88532a0b17da932462dd70a71047"
+      url "https://github.com/allco/tdash/releases/download/v1.7.3/tdash_v1.7.3_linux_amd64.tar.gz"
+      sha256 "7686a6ba16d4f4405ce23eb5a8db65c490cc5b1366475b1678d18fba6ac48cc1"
     end
   end
 
