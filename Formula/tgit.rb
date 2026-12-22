@@ -5,23 +5,23 @@ class Tgit < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/allco/tgit/releases/download/v0.3.0/tgit_v0.3.0_darwin_arm64.tar.gz"
-      sha256 "d0380360daf4c8405f9ef4f73ec153e3a4c8759df0885e13390e5784ba35a2de"
+      url "https://github.com/allco/tgit/releases/download/v0.4.0/tgit_v0.4.0_darwin_arm64.tar.gz"
+      sha256 "267fe37e1852ba6b4530383cfd1f5338bb367b9deb3fe33df741e865851145d5"
     end
     on_intel do
-      url "https://github.com/allco/tgit/releases/download/v0.3.0/tgit_v0.3.0_darwin_amd64.tar.gz"
-      sha256 "5dc004bed2da122080eaaf4541e99cf976dfdd4e07208fea31ffa310d792d36b"
+      url "https://github.com/allco/tgit/releases/download/v0.4.0/tgit_v0.4.0_darwin_amd64.tar.gz"
+      sha256 "a118c3d4660e44c26648adbff8ba33938e56738e5b17bff0e4fcc7eebac7fb8e"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/allco/tgit/releases/download/v0.3.0/tgit_v0.3.0_linux_arm64.tar.gz"
-      sha256 "42431ef43b39af4db72b62b094149387f5bb127dd032c5e2f3f163112f5888f9"
+      url "https://github.com/allco/tgit/releases/download/v0.4.0/tgit_v0.4.0_linux_arm64.tar.gz"
+      sha256 "612c8e8e73675150c6e2f508b90624f294566d71ed9295e2e2e0e5034fe79987"
     end
     on_intel do
-      url "https://github.com/allco/tgit/releases/download/v0.3.0/tgit_v0.3.0_linux_amd64.tar.gz"
-      sha256 "887db484efa7dfd4bb575fd5a5e475d0f54e97fed9ee92ad2161795b49b80f0c"
+      url "https://github.com/allco/tgit/releases/download/v0.4.0/tgit_v0.4.0_linux_amd64.tar.gz"
+      sha256 "5aa3855656b0f5cfc18b00f43a8c34ec32d5c74534a84c536c1c79c4b99c1861"
     end
   end
 
